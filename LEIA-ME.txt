@@ -1,0 +1,23 @@
+SUMI - O CAMINHO DO KANA
+RPG de batalhas para aprender hiragana e katakana. Feito em Godot 4.8.
+
+COMO ABRIR
+1. Extraia o zip inteiro para uma pasta (não abra de dentro do zip).
+2. Abra o Godot, clique em Importar e escolha o arquivo project.godot desta pasta.
+3. Espere a primeira importação e aperte F5 para jogar.
+
+TECLAS
+1 a 4: responder      Q: golpe de palavra      E: tomar chá
+Espaço: continuar     Backspace: apagar kana   Esc: voltar   F11: tela cheia
+Tudo também funciona com mouse ou toque.
+
+ONDE MEXER
+scripts/kana.gd      fases, dicas de pronúncia, palavras e inimigos
+                     (o caminho sem fim, da fase 13 em diante, está em TIPOS e dados_fase)
+scripts/batalha.gd   regras: dano, vida, turnos, sorteio das perguntas
+scripts/ui.gd        cores e fontes
+telas/               uma tela por arquivo
+testes/regras.tscn   confere o conteúdo e simula batalhas (abra e aperte F6)
+
+VER EM FORMATO DE CELULAR
+Com o jogo aberto, deixe a janela mais alta que larga: o layout muda sozinho.

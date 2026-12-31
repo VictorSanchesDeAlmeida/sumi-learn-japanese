@@ -1,0 +1,6 @@
+Ordem dos traços (dados/tracos.json): derivado do KanjiVG, (c) Ulrich Apel,
+licença Creative Commons Attribution-ShareAlike 3.0. https://kanjivg.tagaini.net
+Os traços foram convertidos de SVG para listas de pontos. Este arquivo continua sob a mesma licença,
+e o crédito precisa aparecer no jogo (já está na tela de Opções).
+
+Fontes Klee One e Yuji Boku: SIL Open Font License 1.1 (textos na pasta fontes).
